@@ -1,0 +1,364 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataset": "IELTS Hub 463-Essay Study — Band 6.5 to 7.0 Rubric Failure Patterns",
+  "license": "CC BY 4.0",
+  "generatedAt": "2026-12-14",
+  "sourceStudy": {
+    "title": "Criterion-Level Determinants of Band 7.0 Performance in IELTS Task 2 Writing: An Empirical Analysis of 463 Evaluated Scripts",
+    "workingPaper": "IELTS Hub Empirical Working Paper No. 2026-01",
+    "url": "https://www.ielts-hub.com/research/where-ielts-essays-lose-marks",
+    "sampleSize": 463,
+    "band65Cohort": 73,
+    "band7PlusCohort": 355,
+    "modularErrorTaxonomySample": 82,
+    "codedSentenceEdits": 909
+  },
+  "anonymizationGuarantee": "100% anonymized rubric failure patterns and illustrative textbook micro-examples from free public preview chapters. Zero private learner identifiers or unredacted student records.",
+  "patternCount": 15,
+  "patterns": [
+    {
+      "id": "TR-01",
+      "criterion": "Task Response",
+      "criterionCode": "TR",
+      "name": "The Vanishing Thesis (Fence-Sitting Introduction)",
+      "bandCeiling": "6.0–6.5",
+      "empiricalSignal": {
+        "metric": "intro_stance",
+        "band65FailedOrPartlyPct": 46.6,
+        "band7PlusFailedOrPartlyPct": 7.6,
+        "relativeGapRatio": 6.1,
+        "note": "Largest diagnostic checklist gap in the 463-essay dataset; Task Response jumps +1.56 bands (6.31 → 7.87) across the Band 6.5 → 7.0+ boundary."
+      },
+      "symptom": "Candidate avoids taking a clear position in the introduction (e.g., 'I partly agree with this view, but also disagree') or announces a generic topic without answering the prompt's exact question.",
+      "rubricImpact": "Caps Task Response at Band 6 because the position is unclear or only emerges belatedly in the conclusion.",
+      "surgicalFix": "State an explicit, nuanced position in the final sentence of the introduction using a concession structure: 'While [counterpoint X] has merit, I firmly believe [position Y] because [reason A and reason B].'",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Essay 01: The Vanishing Thesis",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "TR-02",
+      "criterion": "Task Response",
+      "criterionCode": "TR",
+      "name": "The Missing Side (One-Sided Discussion)",
+      "bandCeiling": "6.0",
+      "empiricalSignal": {
+        "metric": "body_organization",
+        "band65FailedOrPartlyPct": 21.9,
+        "band7PlusFailedOrPartlyPct": 2.5,
+        "relativeGapRatio": 8.8,
+        "note": "'Discuss both views' prompts posted the lowest Band 7.0+ rate of any major prompt type (69.0%, n = 116; mean TR 6.95) versus 85.2% on 'Causes and solutions'."
+      },
+      "symptom": "On 'Discuss both views' or 'Advantages and disadvantages' prompts, both body paragraphs argue the candidate's preferred side while ignoring or merely mentioning the opposing view in one line.",
+      "rubricImpact": "Band 6 descriptor explicitly penalizes responses where 'the main parts of the prompt are addressed, though some may be more fully covered than others.'",
+      "surgicalFix": "Assign one dedicated body paragraph (~90–110 words) to each viewpoint before resolving your position, ensuring the opposing side receives steel-manned reasons rather than zero coverage.",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Chapter 01: The Missing Side of the Argument",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "TR-03",
+      "criterion": "Task Response",
+      "criterionCode": "TR",
+      "name": "Asymmetrical Scales & Under-Developed Second Body",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "body_paragraph_balance",
+        "bothBodiesGe80WordsBand7PlusPct": 82.9,
+        "eitherBodyUnder80WordsBand7PlusPct": 63.2,
+        "balancedGapUnder20WordsBand7PlusPct": 78.7,
+        "imbalancedGapGe20WordsBand7PlusPct": 72.9,
+        "note": "Across n = 460 four-plus paragraph scripts, falling under 80 words in either body paragraph cuts Band 7.0+ attainment by 19.7 percentage points (mean 7.26 vs. 6.87)."
+      },
+      "symptom": "Body 1 runs 125+ words while Body 2 shrinks to a rushed 55–70 word straw man under time pressure.",
+      "rubricImpact": "Signals uneven coverage and unsupported claims in the weaker body, dragging Task Response below 7.0.",
+      "surgicalFix": "Plan two balanced 90–110 word body paragraphs (keeping the length delta under 20 words) before starting to write.",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Essay 02: The Unbalanced Scales",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "TR-04",
+      "criterion": "Task Response",
+      "criterionCode": "TR",
+      "name": "The Half-Answered Prompt & Borrowed Template Paragraph",
+      "bandCeiling": "6.0",
+      "empiricalSignal": {
+        "metric": "idea_relevance",
+        "band65FailedOrPartlyPct": 26.0,
+        "band7PlusFailedOrPartlyPct": 6.5,
+        "relativeGapRatio": 4.0,
+        "note": "26.0% of exact Band 6.5 essays (19/73) drifted off-prompt or substituted memorized generic arguments for what the question actually asked."
+      },
+      "symptom": "Answering a two-part question ('Why is it happening? What can be done?') with memorized 'advantages vs. disadvantages' framing, or recycling a pre-learned paragraph from a tangentially related topic.",
+      "rubricImpact": "Severe Task Response ceiling (Band 5.5–6.0) because one half of the prompt remains unanswered or tangent-driven.",
+      "surgicalFix": "Underline every imperative verb in the prompt ('Why', 'What can be done', 'To what extent') and map each body paragraph's topic sentence directly to one prompt mandate.",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Essay 03: The Half-Answered Prompt",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "TR-05",
+      "criterion": "Task Response",
+      "criterionCode": "TR",
+      "name": "One-Sentence Assertion Stacking & Vague Support",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "idea_extension_and_specificity",
+        "ideaExtensionBand65FailedPct": 46.6,
+        "ideaExtensionBand7PlusFailedPct": 24.8,
+        "ideaSpecificityBand65FailedPct": 42.5,
+        "ideaSpecificityBand7PlusFailedPct": 13.3,
+        "note": "Specificity exhibits a 3.2× failure gap (42.5% vs. 13.3%) and idea extension a 1.9× gap (46.6% vs. 24.8%) between Band 6.5 and Band 7.0+."
+      },
+      "symptom": "Cramming 3–4 disconnected ideas into one body paragraph ('Firstly... Secondly... Thirdly...') without explaining the causal mechanism or giving a concrete, realistic illustration.",
+      "rubricImpact": "Band 7 requires main ideas to be 'extended and supported', not merely listed; unexplained lists stall at Band 6.5.",
+      "surgicalFix": "Limit each body paragraph to 1–2 core arguments and develop each with a 3-step chain: Claim → Causal Explanation ('because / this leads to') → Concrete Real-World Illustration.",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Free Diagnostic Reader Samples",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "TR-06",
+      "criterion": "Task Response",
+      "criterionCode": "TR",
+      "name": "The Reversing or Unsubstantiated Conclusion",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "conclusion_summary",
+        "band65FailedOrPartlyPct": 38.4,
+        "band7PlusFailedOrPartlyPct": 16.6,
+        "relativeGapRatio": 2.3,
+        "note": "Nearly two in five Band 6.5 essays (28/73) failed to restate their position cleanly or contradicted/invented points in the closing paragraph."
+      },
+      "symptom": "Ending with a conversational one-liner ('So we need both'), reversing the declared thesis in the final clause, or summarizing an opposing argument that was never written in the body.",
+      "rubricImpact": "Directly triggers the Band 6 clause: 'conclusions drawn may be unclear, unjustified or repetitive.'",
+      "surgicalFix": "Write a 2-sentence conclusion that (1) reaffirms your exact introduction stance in fresh phrasing and (2) synthesizes only the two main reasons actually proved in Body 1 and Body 2.",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Chapter 03: The Conclusion That Reverses the Body",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "CC-01",
+      "criterion": "Coherence & Cohesion",
+      "criterionCode": "CC",
+      "name": "Mechanical Linker Overuse & Template Signposting",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "linking_words",
+        "band65FailedOrPartlyPct": 45.8,
+        "band7PlusFailedOrPartlyPct": 11.8,
+        "relativeGapRatio": 3.9,
+        "note": "Second-largest diagnostic checklist ratio in the entire study (3.9× failure rate at Band 6.5 vs. Band 7.0+)."
+      },
+      "symptom": "Starting nearly every sentence with heavy front-loaded discourse markers ('Firstly,', 'Moreover,', 'Furthermore,', 'In addition to this,', 'On the other hand,') or misusing 'However' when continuing the same side.",
+      "rubricImpact": "Band 6 specifically flags cohesion that is 'faulty or mechanical due to misuse, overuse or omission.'",
+      "surgicalFix": "Replace repetitive sentence-initial linkers with referencing pronouns ('this shift', 'such policies'), clause subordination ('while', 'although', 'whereas'), and clean lexical links.",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Chapter 01: The Missing Side of the Argument",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "CC-02",
+      "criterion": "Coherence & Cohesion",
+      "criterionCode": "CC",
+      "name": "Choppy Intra-Paragraph Progression",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "intra_paragraph_flow",
+        "band65FailedOrPartlyPct": 45.2,
+        "band7PlusFailedOrPartlyPct": 16.9,
+        "relativeGapRatio": 2.7,
+        "note": "45.2% of Band 6.5 essays (33/73) exhibited disjointed sentence-to-sentence transitions inside body paragraphs."
+      },
+      "symptom": "Sentences sit next to each other on the same general topic without explicit logical bridges (cause → effect, general → specific, claim → contrast), forcing the examiner to infer the link.",
+      "rubricImpact": "Prevents Band 7+ 'clear progression throughout' even when paragraph boundaries exist.",
+      "surgicalFix": "Apply the given-before-new principle: echo the key concept from the end of Sentence A near the start of Sentence B using a summarizing noun phrase ('This financial pressure...', 'Such flexibility...').",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Essay 01: The Vanishing Thesis",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "CC-03",
+      "criterion": "Coherence & Cohesion",
+      "criterionCode": "CC",
+      "name": "Weak Body 2 Topic Framing & Inter-Paragraph Jumps",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "body2_framing_and_inter_paragraph_transitions",
+        "body2FramingBand65FailedPct": 26.2,
+        "body2FramingBand7PlusFailedPct": 3.3,
+        "body2FramingRelativeGapRatio": 7.9,
+        "interParagraphBand65FailedPct": 17.8,
+        "interParagraphBand7PlusFailedPct": 7.6,
+        "note": "Body 2 opening tone & transition shows a 7.9× failure ratio at Band 6.5 (26.2% vs. 3.3% at Band 7.0+)."
+      },
+      "symptom": "Opening Body 2 with a vague placeholder ('On the other hand, there are some disadvantages') or contradictory pivot ('Despite the aforementioned arguments...') that does not announce the paragraph's central topic.",
+      "rubricImpact": "Fails Band 7 requirement to 'present a clear central topic within each paragraph.'",
+      "surgicalFix": "Write a content-bearing topic sentence for Body 2 that signals both the logical turn from Body 1 and the exact argument ahead (e.g., 'However, real teaching involves far more than presenting facts and grading exercises.').",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Essay 01 & Essay 02",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "LR-01",
+      "criterion": "Lexical Resource",
+      "criterionCode": "LR",
+      "name": "Forced 'Band 9' Vocabulary & Collocation Misfires (The Vocabulary Myth)",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "lr_bottleneck_vs_word_choice_edits",
+        "soleLowestAtBand65Pct": 2.7,
+        "soleLowestAtBand65Count": 2,
+        "wordChoiceShareOfCodedEditsPct": 19.4,
+        "wordChoiceEssaysAffectedPct": 90.2,
+        "band7PlusWithLrBelow7Pct": 46.5,
+        "note": "Vocabulary was the sole lowest criterion in only 2.7% (2/73) of Band 6.5 scripts, and 43.9% of Band 7.0+ essays scored <7.0 in BOTH LR and GRA. Chasing rare synonyms causes unnatural collocations (176 word-choice edits across 90.2% of modular scripts)."
+      },
+      "symptom": "Inserting memorized archaic or ornate words ('myriad ramifications', 'avail text', 'huge information', 'promptly helps in lowering down') that violate natural English collocation.",
+      "rubricImpact": "Band 7 rewards 'awareness of style and collocation', not thesaurus density; forced words lower LR to 6.0–6.5 while also hurting clarity.",
+      "surgicalFix": "Prioritize natural verb-noun and adjective-noun collocations ('vast amounts of data', 'alleviate congestion', 'reliable connectivity') over rare single-word synonyms.",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Essay 01: The Vanishing Thesis",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "LR-02",
+      "criterion": "Lexical Resource",
+      "criterionCode": "LR",
+      "name": "Informal Register Drift, Shorthand & Stem Repetition",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "lr_below_7_at_band65",
+        "band65LrBelow7Pct": 91.8,
+        "spellingShareOfCodedEditsPct": 7.8,
+        "spellingEssaysAffectedPct": 43.9,
+        "note": "91.8% of Band 6.5 scripts scored below 7.0 in LR (mean 6.53), commonly due to conversational phrasing, symbol shorthand ('24*7'), spelling slips, and heavy repetition of prompt nouns."
+      },
+      "symptom": "Using spoken contractions/idioms ('kids', 'never get tired', 'super bad', '24*7') or repeating the same 3 prompt words ('students', 'materials', 'available') six times per paragraph.",
+      "rubricImpact": "Signals inadequate register control and limited paraphrase flexibility for Band 7.",
+      "surgicalFix": "Maintain formal academic tone throughout, write out quantities in words, and prepare 2–3 natural contextual synonyms per core prompt noun during the 3-minute planning phase.",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Chapter 01: The Missing Side of the Argument",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "GRA-01",
+      "criterion": "Grammatical Range & Accuracy",
+      "criterionCode": "GRA",
+      "name": "Body-Paragraph Grammar Error Concentration",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "grammar_coded_edits_and_body_concentration",
+        "graSoleLowestAtBand65Pct": 58.9,
+        "graLowestIncludingTiesAtBand65Pct": 67.1,
+        "grammarShareOfCodedEditsPct": 66.3,
+        "grammarEditsCount": 603,
+        "meanGrammarEditsPerEssay": 7.35,
+        "bodyParagraphErrorSharePct": 78.7,
+        "note": "Grammar accounted for 66.3% (603/909) of all coded sentence edits across 98.8% of modular scripts, and 78.7% (715/909) of all edits occurred inside body paragraphs."
+      },
+      "symptom": "Clean memorized introduction followed by escalating verb-tense, subject-verb agreement, and plural/uncountable errors inside the spontaneous body paragraphs where original arguments are built.",
+      "rubricImpact": "GRA is the single most frequent lowest score at Band 6.5 (58.9% sole lowest; 98.6% below 7.0), preventing the Band 7 'majority of error-free sentences' benchmark.",
+      "surgicalFix": "Reserve the final 4 minutes exclusively to audit body-paragraph verbs, subject-verb agreement, and singular/plural noun agreement sentence by sentence.",
+      "freePreviewReference": {
+        "book": "Behind the Red Pen",
+        "chapter": "Free Diagnostic Reader Samples",
+        "url": "https://www.ielts-hub.com/books/behind-the-red-pen/reader"
+      }
+    },
+    {
+      "id": "GRA-02",
+      "criterion": "Grammatical Range & Accuracy",
+      "criterionCode": "GRA",
+      "name": "Missing Articles, Copula Verbs & Broken Complex Clauses",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "gra_below_7_at_band65",
+        "band65GraBelow7Pct": 98.6,
+        "band65GraMean": 6.28,
+        "band7PlusGraMean": 6.73,
+        "note": "79.5% of Band 6.5 scripts scored below 6.5 in GRA (mean 6.28). Small omissions (missing 'a/the' or 'is/are') silently disqualify otherwise well-structured sentences from being counted as error-free."
+      },
+      "symptom": "Omitting articles before singular countable nouns ('provide convenient learning experience'), dropping linking verbs ('the printed materials usually available'), or leaving 'which/because' clauses as sentence fragments.",
+      "rubricImpact": "Even when meaning stays clear, recurring micro-omissions keep error-free sentence share below the Band 7 threshold.",
+      "surgicalFix": "Run a fast 2-pass proofread on every body sentence: (1) locate the finite main verb in every clause, and (2) check every singular countable noun for a determiner ('a/an/the/this/their').",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Chapter 01: The Missing Side of the Argument",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "GRA-03",
+      "criterion": "Grammatical Range & Accuracy",
+      "criterionCode": "GRA",
+      "name": "Comma Splices, Punctuation Breakdown & Over-Nested Clauses",
+      "bandCeiling": "6.5",
+      "empiricalSignal": {
+        "metric": "punctuation_edits_and_overlength_drop",
+        "punctuationShareOfCodedEditsPct": 6.5,
+        "punctuationEssaysAffectedPct": 40.2,
+        "overlength350To399Band7PlusPct": 75.0,
+        "peak300To349Band7PlusPct": 86.9,
+        "note": "40.2% of modular scripts required punctuation edits (59/909); essays over 350 words lose accuracy and focus, dropping Band 7.0+ attainment by 11.9 percentage points from the 300–349 word peak."
+      },
+      "symptom": "Joining independent clauses with commas ('Online courses are expensive, therefore many students cannot afford them') or chaining 3–4 relative/adverbial clauses into a 45-word sentence that loses its subject.",
+      "rubricImpact": "Reduces punctuation control and causes complex-structure errors that pull GRA down to 6.0–6.5.",
+      "surgicalFix": "Keep sentences crisp (15–26 words average), pair one subordinate clause cleanly per main clause, and use a period or semicolon before conjunctive adverbs ('however', 'therefore', 'consequently').",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Chapter 02 & Chapter 03",
+        "url": "https://www.ielts-hub.com/books/band-6-5-to-7-5/reader"
+      }
+    },
+    {
+      "id": "WP-01",
+      "criterion": "Word Count & Pacing (Cross-Criterion)",
+      "criterionCode": "TR/GRA",
+      "name": "The Inverted-U Length Trap (<250w Underdevelopment vs. 350+w Drift)",
+      "bandCeiling": "6.0–6.5",
+      "empiricalSignal": {
+        "metric": "word_count_brackets",
+        "under250Band7PlusPct": 51.4,
+        "under250MeanTr": 6.40,
+        "words250To299Band7PlusPct": 84.0,
+        "words300To349PeakBand7PlusPct": 86.9,
+        "words300To349PeakMeanTr": 7.97,
+        "words350To399Band7PlusPct": 75.0,
+        "words350To399MeanTr": 7.20,
+        "note": "29.2% of Band 6.5 scripts missed the >240-word floor vs. 9.0% at Band 7.0+. Peak performance sits strictly in the 280–340 word corridor."
+      },
+      "symptom": "Either stopping below 250 words (leaving arguments skeletal) or chasing 360–400+ words with zero proofreading buffer, introducing repetition and unedited grammar slips.",
+      "rubricImpact": "Under-length essays fail Task Response development (51.4% Band 7.0+); over-length essays dilute focus and sacrifice proofreading time (75.0% vs. 86.9% at 300–349 words).",
+      "surgicalFix": "Target 290–330 words total: Intro (~45w) + Body 1 (~105w) + Body 2 (~105w) + Conclusion (~45w), leaving 4–5 minutes to proofread.",
+      "freePreviewReference": {
+        "book": "Break the Band 6.5 Ceiling",
+        "chapter": "Empirical Study & Pacing Guide",
+        "url": "https://www.ielts-hub.com/research/where-ielts-essays-lose-marks"
+      }
+    }
+  ]
+}

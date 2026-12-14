@@ -7,6 +7,7 @@ Open-access aggregate statistics and reproducible figures from **IELTS Hub Empir
 
 - **Full Working Paper:** [https://www.ielts-hub.com/research/where-ielts-essays-lose-marks](https://www.ielts-hub.com/research/where-ielts-essays-lose-marks)
 - **Aggregate Dataset (JSON):** [`data/essay-study-stats.json`](./data/essay-study-stats.json)
+- **Structured Rubric Failure Patterns (15 Patterns, JSON):** [`data/rubric-failure-patterns.json`](./data/rubric-failure-patterns.json)
 - **Annotated Error Taxonomy Examples (Free Reader Sample):** [Behind the Red Pen — Sample Chapters](https://www.ielts-hub.com/books/behind-the-red-pen/reader)
 
 ---
@@ -104,6 +105,30 @@ Across **N = 463** completed IELTS Writing Task 2 scripts evaluated between **Ju
 
 ---
 
+## 15 Structured Band 6.5 → 7.0 Rubric Failure Patterns
+
+Machine-readable catalog in [`data/rubric-failure-patterns.json`](./data/rubric-failure-patterns.json) mapping every empirical signal in the 463-essay dataset to its official IELTS Task 2 rubric impact, surgical fix, and free public preview chapter reference:
+
+| Pattern ID | Criterion | Failure Mode | Empirical Signal (`N = 463`) |
+| :---: | :---: | --- | --- |
+| `TR-01` | TR | **The Vanishing Thesis (Fence-Sitting Intro)** | **6.1×** gap (`46.6%` failed at 6.5 vs. `7.6%` at 7.0+) |
+| `TR-02` | TR | **The Missing Side (One-Sided Discussion)** | **8.8×** body-org gap (`21.9%` vs. `2.5%`); *Discuss both views* = `69.0%` 7.0+ |
+| `TR-03` | TR | **Asymmetrical Scales & Short Second Body** | Both bodies ≥80w = `82.9%` 7.0+ vs. `63.2%` when either <80w |
+| `TR-04` | TR | **Half-Answered Prompt & Borrowed Template** | **4.0×** relevance gap (`26.0%` at 6.5 vs. `6.5%` at 7.0+) |
+| `TR-05` | TR | **Assertion Stacking & Vague Support** | **3.2×** specificity gap (`42.5%` vs. `13.3%`); `46.6%` failed extension |
+| `TR-06` | TR | **Reversing or Unsubstantiated Conclusion** | **2.3×** gap (`38.4%` failed at 6.5 vs. `16.6%` at 7.0+) |
+| `CC-01` | CC | **Mechanical Linker Overuse** | **3.9×** gap (`45.8%` failed at 6.5 vs. `11.8%` at 7.0+) |
+| `CC-02` | CC | **Choppy Intra-Paragraph Progression** | **2.7×** gap (`45.2%` failed at 6.5 vs. `16.9%` at 7.0+) |
+| `CC-03` | CC | **Weak Body 2 Framing & Abrupt Pivots** | **7.9×** Body 2 framing gap (`26.2%` vs. `3.3%`) |
+| `LR-01` | LR | **Forced Rare Vocabulary & Collocation Misfires** | Only `2.7%` sole LR bottleneck at 6.5; `19.4%` of edits are word choice (`90.2%` of scripts) |
+| `LR-02` | LR | **Informal Register Drift, Shorthand & Repetition** | `91.8%` of Band 6.5 scripts <7.0 LR; `7.8%` spelling edits |
+| `GRA-01` | GRA | **Body-Paragraph Grammar Concentration** | `58.9%` sole GRA lowest at 6.5; `66.3%` grammar edits; `78.7%` in bodies |
+| `GRA-02` | GRA | **Missing Articles, Copula Verbs & Fragments** | `98.6%` of Band 6.5 scripts <7.0 GRA (mean `6.28`) |
+| `GRA-03` | GRA | **Comma Splices & Over-Nested Run-On Clauses** | `40.2%` of scripts have punctuation edits; 350–399w drops to `75.0%` 7.0+ |
+| `WP-01` | TR/GRA | **Inverted-U Length Trap (<250w vs. 350+w)** | `<250w` = `51.4%` 7.0+ · `300–349w` peak = `86.9%` · `350–399w` = `75.0%` |
+
+---
+
 ## Repository Structure
 
 ```text
@@ -111,7 +136,8 @@ Across **N = 463** completed IELTS Writing Task 2 scripts evaluated between **Ju
 ├── README.md                                # Study summary, methodology, tables & citation
 ├── LICENSE                                  # Creative Commons Attribution 4.0 International (CC BY 4.0)
 ├── data/
-│   └── essay-study-stats.json               # Full anonymized aggregate statistics (N = 463)
+│   ├── essay-study-stats.json               # Full anonymized aggregate statistics (N = 463)
+│   └── rubric-failure-patterns.json         # 15 structured Band 6.5 → 7.0 failure patterns
 └── charts/
     ├── band65-bottleneck-vs-jump.svg        # Vocab myth vs. Task Response driver at Band 6.5
     ├── word-count-band7-curve.svg           # Word-count bracket vs. Band 7.0+ attainment curve
