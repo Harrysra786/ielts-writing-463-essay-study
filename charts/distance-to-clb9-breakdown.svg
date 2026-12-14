@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title desc">
+  <title id="title">Distance to Band 7.0 (CLB 9) Breakdown Among Band 6.5 Scripts (n = 73)</title>
+  <desc id="desc">Chart illustrating how close Band 6.5 essays sit to Band 7.0 overall (CLB 9): 74.0% already score 7.0+ in at least one criterion, 38.4% are within 0.5 band in a single criterion, and 68.5% are within 1.0 band in a single criterion; meanwhile 43.9% of Band 7.0+ scripts scored below 7.0 in both Vocabulary and Grammar.</desc>
+  <rect width="880" height="420" fill="#ffffff" rx="8"/>
+  <rect x="0.5" y="0.5" width="879" height="419" fill="none" stroke="#e2e8f0" rx="8"/>
+
+  <!-- Header -->
+  <text x="32" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0f172a">How Close Are Band 6.5 Essays to Band 7.0 / CLB 9?</text>
+  <text x="32" y="62" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Most Band 6.5 scripts are near-misses (mean cumulative shortfall: 0.83 band points), and 43.9% of Band 7.0+ essays succeed without 7.0 in LR or GRA.</text>
+  <line x1="32" y1="78" x2="848" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Section: Near-Miss Profile of Band 6.5 Scripts (n = 73) -->
+  <text x="32" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">A. Proximity to Band 7.0 Overall (Exact Band 6.5 Cohort, n = 73)</text>
+
+  <!-- Row 1: At least 1 criterion >= 7.0: 74.0% (54/73) -->
+  <text x="32" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Already ≥ 7.0 in at least one criterion</text>
+  <rect x="32" y="152" width="380" height="26" rx="4" fill="#f1f5f9"/>
+  <rect x="32" y="152" width="281" height="26" rx="4" fill="#0f766e"/>
+  <text x="321" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0f766e">74.0% (54/73)</text>
+
+  <!-- Row 2: Within 1.0 band in one criterion: 68.5% (50/73) -->
+  <text x="32" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Within 1.0 band (single criterion) of Band 7.0</text>
+  <rect x="32" y="220" width="380" height="26" rx="4" fill="#f1f5f9"/>
+  <rect x="32" y="220" width="260" height="26" rx="4" fill="#1e3a5f"/>
+  <text x="300" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1e3a5f">68.5% (50/73)</text>
+
+  <!-- Row 3: Within 0.5 band in one criterion: 38.4% (28/73) -->
+  <text x="32" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#b4232a">Within 0.5 band (single criterion) of Band 7.0</text>
+  <rect x="32" y="288" width="380" height="26" rx="4" fill="#f1f5f9"/>
+  <rect x="32" y="288" width="146" height="26" rx="4" fill="#b4232a"/>
+  <text x="186" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#b4232a">38.4% (28/73)</text>
+
+  <!-- Row 4: Spread >= 1.0 band between criteria: 60.3% -->
+  <text x="32" y="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">Criterion spread ≥ 1.0 band across 4 rubrics: <tspan font-weight="700" fill="#0f172a">60.3%</tspan> (mean spread: 1.22)</text>
+
+  <!-- Vertical Divider -->
+  <line x1="452" y1="96" x2="452" y2="368" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Right Section: Band 7.0+ Criterion Profile (n = 355) -->
+  <text x="476" y="108" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">B. How Band 7.0+ Scripts Actually Score (n = 355)</text>
+
+  <!-- Metric 1: Both TR & CC >= 7.0: 80.0% -->
+  <text x="476" y="142" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Both Task Response &amp; Coherence ≥ 7.0</text>
+  <rect x="476" y="152" width="372" height="26" rx="4" fill="#f1f5f9"/>
+  <rect x="476" y="152" width="298" height="26" rx="4" fill="#0f766e"/>
+  <text x="782" y="170" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#0f766e" text-anchor="end">80.0% (284)</text>
+
+  <!-- Metric 2: GRA < 7.0: 74.1% -->
+  <text x="476" y="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#0f172a">Scored &lt; 7.0 in Grammar (GRA) yet hit 7.0+</text>
+  <rect x="476" y="220" width="372" height="26" rx="4" fill="#f1f5f9"/>
+  <rect x="476" y="220" width="276" height="26" rx="4" fill="#475569"/>
+  <text x="760" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#334155">74.1%</text>
+
+  <!-- Metric 3: Both LR & GRA < 7.0: 43.9% -->
+  <text x="476" y="278" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#c2410c">Scored &lt; 7.0 in BOTH Vocab &amp; Grammar</text>
+  <rect x="476" y="288" width="372" height="26" rx="4" fill="#f1f5f9"/>
+  <rect x="476" y="288" width="163" height="26" rx="4" fill="#c2410c"/>
+  <text x="647" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#c2410c">43.9% (156/355)</text>
+
+  <!-- Takeaway note -->
+  <text x="476" y="344" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">Strong TR + CC reliably lifts overall mean ≥ 6.75 → <tspan font-weight="700" fill="#0f172a">Band 7.0</tspan>.</text>
+
+  <!-- Footer -->
+  <line x1="32" y1="382" x2="848" y2="382" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="32" y="403" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Source: Anonymized aggregate IELTS Task 2 dataset (N = 463; official IELTS half-band rounding: 4-criterion mean ≥ 6.75 rounds to Band 7.0). Licensed CC BY 4.0.</text>
+</svg>

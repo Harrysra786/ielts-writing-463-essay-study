@@ -1,0 +1,1757 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-07",
+    "collection": "essaySubmissions",
+    "totalDocs": 466,
+    "completedDocs": 463,
+    "uniqueLearners": 60,
+    "meanEssaysPerLearner": 7.72,
+    "medianEssaysPerLearner": 5,
+    "excludedDocs": 3,
+    "excludedBreakdown": {
+      "incompleteStatus": 3,
+      "missingOrInvalidScores": 0,
+      "missingWordCount": 0
+    },
+    "schemaGenerations": {
+      "legacyCheckedEssay": 381,
+      "modularPipeline": 82,
+      "comparison": {
+        "legacyCheckedEssay": {
+          "n": 381,
+          "meanOverall": 7.16,
+          "band7PlusPct": 76.6
+        },
+        "modularPipeline": {
+          "n": 82,
+          "meanOverall": 7.05,
+          "band7PlusPct": 76.8
+        }
+      }
+    },
+    "scoreGranularity": {
+      "nonHalfStepCriterionDocs": 436,
+      "usesFineGrainedCriterionScale": true,
+      "note": "Individual criterion scores are stored on a 0–90 integer scale (0.1 band resolution) and converted to 0–9 bands; overall band uses official IELTS half-band rounding of the 4-criterion mean."
+    },
+    "dateRange": {
+      "earliest": "2025-07-01",
+      "latest": "2026-11-06",
+      "spanDays": 493,
+      "byMonth": [
+        {
+          "month": "2025-07",
+          "count": 40
+        },
+        {
+          "month": "2025-08",
+          "count": 27
+        },
+        {
+          "month": "2025-09",
+          "count": 49
+        },
+        {
+          "month": "2025-10",
+          "count": 24
+        },
+        {
+          "month": "2025-11",
+          "count": 24
+        },
+        {
+          "month": "2025-12",
+          "count": 33
+        },
+        {
+          "month": "2026-01",
+          "count": 16
+        },
+        {
+          "month": "2026-02",
+          "count": 22
+        },
+        {
+          "month": "2026-03",
+          "count": 29
+        },
+        {
+          "month": "2026-04",
+          "count": 28
+        },
+        {
+          "month": "2026-05",
+          "count": 29
+        },
+        {
+          "month": "2026-06",
+          "count": 61
+        },
+        {
+          "month": "2026-07",
+          "count": 38
+        },
+        {
+          "month": "2026-08",
+          "count": 4
+        },
+        {
+          "month": "2026-09",
+          "count": 19
+        },
+        {
+          "month": "2026-10",
+          "count": 17
+        },
+        {
+          "month": "2026-11",
+          "count": 3
+        }
+      ]
+    },
+    "anonymizationGuarantee": "100% anonymized aggregate statistics. Zero user IDs, emails, names, IP addresses, or student essay text are stored or published."
+  },
+  "overview": {
+    "n": 463,
+    "meanOverall": 7.14,
+    "medianOverall": 7,
+    "stdDevOverall": 0.65,
+    "minOverall": 2.5,
+    "maxOverall": 8.5,
+    "meanRawAverage": 7.13,
+    "medianRawAverage": 7.15,
+    "band7PlusCount": 355,
+    "band7PlusPct": 76.7,
+    "stuckAt65OrBelowCount": 108,
+    "stuckAt65OrBelowPct": 23.3,
+    "exact65Count": 73,
+    "exact65Pct": 15.8,
+    "band60And65Count": 99,
+    "band60And65Pct": 21.4,
+    "bandDistribution": [
+      {
+        "band": "≤4.0",
+        "key": "le_4.0",
+        "count": 1,
+        "pct": 0.2
+      },
+      {
+        "band": "4.5",
+        "key": "4.5",
+        "count": 0,
+        "pct": 0
+      },
+      {
+        "band": "5.0",
+        "key": "5.0",
+        "count": 3,
+        "pct": 0.6
+      },
+      {
+        "band": "5.5",
+        "key": "5.5",
+        "count": 5,
+        "pct": 1.1
+      },
+      {
+        "band": "6.0",
+        "key": "6.0",
+        "count": 26,
+        "pct": 5.6
+      },
+      {
+        "band": "6.5",
+        "key": "6.5",
+        "count": 73,
+        "pct": 15.8
+      },
+      {
+        "band": "7.0",
+        "key": "7.0",
+        "count": 150,
+        "pct": 32.4
+      },
+      {
+        "band": "7.5",
+        "key": "7.5",
+        "count": 131,
+        "pct": 28.3
+      },
+      {
+        "band": "8.0+",
+        "key": "ge_8.0",
+        "count": 74,
+        "pct": 16
+      }
+    ]
+  },
+  "criteria": {
+    "all": {
+      "TR": {
+        "code": "TR",
+        "label": "Task Response",
+        "shortLabel": "Task Response",
+        "mean": 7.34,
+        "median": 7.8,
+        "min": 1,
+        "max": 9,
+        "pct7Plus": 67,
+        "pctBelow65": 16,
+        "pctBelow7": 33
+      },
+      "CC": {
+        "code": "CC",
+        "label": "Coherence & Cohesion",
+        "shortLabel": "Coherence",
+        "mean": 7.65,
+        "median": 7.8,
+        "min": 3.5,
+        "max": 8.8,
+        "pct7Plus": 84.4,
+        "pctBelow65": 4.1,
+        "pctBelow7": 15.6
+      },
+      "LR": {
+        "code": "LR",
+        "label": "Lexical Resource",
+        "shortLabel": "Vocabulary",
+        "mean": 6.91,
+        "median": 6.8,
+        "min": 3,
+        "max": 8.5,
+        "pct7Plus": 42.8,
+        "pctBelow65": 13.8,
+        "pctBelow7": 57.2
+      },
+      "GRA": {
+        "code": "GRA",
+        "label": "Grammatical Range & Accuracy",
+        "shortLabel": "Grammar",
+        "mean": 6.6,
+        "median": 6.5,
+        "min": 2.5,
+        "max": 8.8,
+        "pct7Plus": 20.1,
+        "pctBelow65": 36.5,
+        "pctBelow7": 79.9
+      }
+    },
+    "band60And65": {
+      "TR": {
+        "code": "TR",
+        "label": "Task Response",
+        "shortLabel": "Task Response",
+        "mean": 5.84,
+        "median": 6.2,
+        "min": 1.5,
+        "max": 7.5,
+        "pct7Plus": 10.1,
+        "pctBelow65": 55.6,
+        "pctBelow7": 89.9
+      },
+      "CC": {
+        "code": "CC",
+        "label": "Coherence & Cohesion",
+        "shortLabel": "Coherence",
+        "mean": 6.98,
+        "median": 7,
+        "min": 6.2,
+        "max": 8.5,
+        "pct7Plus": 51.5,
+        "pctBelow65": 15.2,
+        "pctBelow7": 48.5
+      },
+      "LR": {
+        "code": "LR",
+        "label": "Lexical Resource",
+        "shortLabel": "Vocabulary",
+        "mean": 6.48,
+        "median": 6.5,
+        "min": 5.8,
+        "max": 7.2,
+        "pct7Plus": 8.1,
+        "pctBelow65": 44.4,
+        "pctBelow7": 91.9
+      },
+      "GRA": {
+        "code": "GRA",
+        "label": "Grammatical Range & Accuracy",
+        "shortLabel": "Grammar",
+        "mean": 6.25,
+        "median": 6.2,
+        "min": 5.5,
+        "max": 7,
+        "pct7Plus": 1,
+        "pctBelow65": 80.8,
+        "pctBelow7": 99
+      }
+    },
+    "band65": {
+      "TR": {
+        "code": "TR",
+        "label": "Task Response",
+        "shortLabel": "Task Response",
+        "mean": 6.31,
+        "median": 6.5,
+        "min": 3,
+        "max": 7.5,
+        "pct7Plus": 13.7,
+        "pctBelow65": 41.1,
+        "pctBelow7": 86.3
+      },
+      "CC": {
+        "code": "CC",
+        "label": "Coherence & Cohesion",
+        "shortLabel": "Coherence",
+        "mean": 7.04,
+        "median": 7,
+        "min": 6.2,
+        "max": 8.5,
+        "pct7Plus": 56.2,
+        "pctBelow65": 6.8,
+        "pctBelow7": 43.8
+      },
+      "LR": {
+        "code": "LR",
+        "label": "Lexical Resource",
+        "shortLabel": "Vocabulary",
+        "mean": 6.53,
+        "median": 6.5,
+        "min": 6,
+        "max": 7.2,
+        "pct7Plus": 8.2,
+        "pctBelow65": 38.4,
+        "pctBelow7": 91.8
+      },
+      "GRA": {
+        "code": "GRA",
+        "label": "Grammatical Range & Accuracy",
+        "shortLabel": "Grammar",
+        "mean": 6.28,
+        "median": 6.2,
+        "min": 6,
+        "max": 7,
+        "pct7Plus": 1.4,
+        "pctBelow65": 79.5,
+        "pctBelow7": 98.6
+      }
+    },
+    "band7Plus": {
+      "TR": {
+        "code": "TR",
+        "label": "Task Response",
+        "shortLabel": "Task Response",
+        "mean": 7.87,
+        "median": 8,
+        "min": 3.5,
+        "max": 9,
+        "pct7Plus": 84.5,
+        "pctBelow65": 3.1,
+        "pctBelow7": 15.5
+      },
+      "CC": {
+        "code": "CC",
+        "label": "Coherence & Cohesion",
+        "shortLabel": "Coherence",
+        "mean": 7.88,
+        "median": 8,
+        "min": 6.5,
+        "max": 8.8,
+        "pct7Plus": 95.2,
+        "pctBelow65": 0,
+        "pctBelow7": 4.8
+      },
+      "LR": {
+        "code": "LR",
+        "label": "Lexical Resource",
+        "shortLabel": "Vocabulary",
+        "mean": 7.06,
+        "median": 7,
+        "min": 6.2,
+        "max": 8.5,
+        "pct7Plus": 53.5,
+        "pctBelow65": 3.9,
+        "pctBelow7": 46.5
+      },
+      "GRA": {
+        "code": "GRA",
+        "label": "Grammatical Range & Accuracy",
+        "shortLabel": "Grammar",
+        "mean": 6.73,
+        "median": 6.5,
+        "min": 6,
+        "max": 8.8,
+        "pct7Plus": 25.9,
+        "pctBelow65": 22.5,
+        "pctBelow7": 74.1
+      }
+    },
+    "jumpBand65To7Plus": {
+      "TR": 1.56,
+      "CC": 0.84,
+      "LR": 0.53,
+      "GRA": 0.45
+    },
+    "band7PlusProfile": {
+      "n": 355,
+      "graBelow7Count": 263,
+      "graBelow7Pct": 74.1,
+      "lrBelow7Count": 165,
+      "lrBelow7Pct": 46.5,
+      "bothLrAndGraBelow7Count": 156,
+      "bothLrAndGraBelow7Pct": 43.9,
+      "bothTrAndCc7PlusCount": 284,
+      "bothTrAndCc7PlusPct": 80
+    }
+  },
+  "band65Autopsy": {
+    "band65Only": {
+      "n": 73,
+      "bottleneck": {
+        "TR": {
+          "code": "TR",
+          "label": "Task Response",
+          "shortLabel": "Task Response",
+          "soleLowestCount": 21,
+          "soleLowestPct": 28.8,
+          "lowestIncludingTiesCount": 26,
+          "lowestIncludingTiesPct": 35.6,
+          "below7Count": 63,
+          "below7Pct": 86.3
+        },
+        "CC": {
+          "code": "CC",
+          "label": "Coherence & Cohesion",
+          "shortLabel": "Coherence",
+          "soleLowestCount": 1,
+          "soleLowestPct": 1.4,
+          "lowestIncludingTiesCount": 1,
+          "lowestIncludingTiesPct": 1.4,
+          "below7Count": 32,
+          "below7Pct": 43.8
+        },
+        "LR": {
+          "code": "LR",
+          "label": "Lexical Resource",
+          "shortLabel": "Vocabulary",
+          "soleLowestCount": 2,
+          "soleLowestPct": 2.7,
+          "lowestIncludingTiesCount": 5,
+          "lowestIncludingTiesPct": 6.8,
+          "below7Count": 67,
+          "below7Pct": 91.8
+        },
+        "GRA": {
+          "code": "GRA",
+          "label": "Grammatical Range & Accuracy",
+          "shortLabel": "Grammar",
+          "soleLowestCount": 43,
+          "soleLowestPct": 58.9,
+          "lowestIncludingTiesCount": 49,
+          "lowestIncludingTiesPct": 67.1,
+          "below7Count": 72,
+          "below7Pct": 98.6
+        }
+      },
+      "rankedBottlenecks": [
+        {
+          "code": "GRA",
+          "label": "Grammatical Range & Accuracy",
+          "shortLabel": "Grammar",
+          "lowestIncludingTiesCount": 49,
+          "lowestIncludingTiesPct": 67.1,
+          "soleLowestCount": 43,
+          "soleLowestPct": 58.9,
+          "below7Pct": 98.6
+        },
+        {
+          "code": "TR",
+          "label": "Task Response",
+          "shortLabel": "Task Response",
+          "lowestIncludingTiesCount": 26,
+          "lowestIncludingTiesPct": 35.6,
+          "soleLowestCount": 21,
+          "soleLowestPct": 28.8,
+          "below7Pct": 86.3
+        },
+        {
+          "code": "LR",
+          "label": "Lexical Resource",
+          "shortLabel": "Vocabulary",
+          "lowestIncludingTiesCount": 5,
+          "lowestIncludingTiesPct": 6.8,
+          "soleLowestCount": 2,
+          "soleLowestPct": 2.7,
+          "below7Pct": 91.8
+        },
+        {
+          "code": "CC",
+          "label": "Coherence & Cohesion",
+          "shortLabel": "Coherence",
+          "lowestIncludingTiesCount": 1,
+          "lowestIncludingTiesPct": 1.4,
+          "soleLowestCount": 1,
+          "soleLowestPct": 1.4,
+          "below7Pct": 43.8
+        }
+      ],
+      "trOrCcIsLowestCount": 27,
+      "trOrCcIsLowestPct": 37,
+      "trOrCcSolelyLowestCount": 22,
+      "trOrCcSolelyLowestPct": 30.1,
+      "lrOrGraIsLowestCount": 51,
+      "lrOrGraIsLowestPct": 69.9,
+      "lrOrGraSolelyLowestCount": 46,
+      "lrOrGraSolelyLowestPct": 63,
+      "nearMissClb9": {
+        "atLeastOneCriterion7PlusCount": 54,
+        "atLeastOneCriterion7PlusPct": 74,
+        "twoOrMoreCriteria7PlusCount": 4,
+        "twoOrMoreCriteria7PlusPct": 5.5,
+        "threeOrMoreCriteria7PlusCount": 0,
+        "threeOrMoreCriteria7PlusPct": 0,
+        "withinHalfBandOf7Count": 28,
+        "withinHalfBandOf7Pct": 38.4,
+        "withinOneBandOf7Count": 50,
+        "withinOneBandOf7Pct": 68.5,
+        "meanSumGapToBand7": 0.83
+      },
+      "vocabAndGrammarMyth": {
+        "lr7PlusCount": 6,
+        "lr7PlusPct": 8.2,
+        "gra7PlusCount": 1,
+        "gra7PlusPct": 1.4,
+        "lrOrGra7PlusCount": 7,
+        "lrOrGra7PlusPct": 9.6,
+        "lrAndGra7PlusCount": 0,
+        "lrAndGra7PlusPct": 0,
+        "lrOrGra7PlusPulledDownByTrOrCcCount": 7,
+        "lrOrGra7PlusPulledDownByTrOrCcPct": 9.6,
+        "lrOrGra7PlusPulledDownByTrCount": 7,
+        "lrOrGra7PlusPulledDownByTrPct": 9.6,
+        "lrOrGra7PlusPulledDownByCcCount": 6,
+        "lrOrGra7PlusPulledDownByCcPct": 8.2,
+        "trBelowLrCount": 36,
+        "trBelowLrPct": 49.3,
+        "ccBelowLrCount": 12,
+        "ccBelowLrPct": 16.4,
+        "minTrCcBelowMinLrGraCount": 22,
+        "minTrCcBelowMinLrGraPct": 30.1
+      },
+      "criterionSpread": {
+        "mean": 1.22,
+        "median": 1,
+        "max": 5,
+        "spreadGe05Pct": 93.2,
+        "spreadGe10Pct": 60.3,
+        "spreadGe15Pct": 20.5
+      }
+    },
+    "band60And65": {
+      "n": 99,
+      "bottleneck": {
+        "TR": {
+          "code": "TR",
+          "label": "Task Response",
+          "shortLabel": "Task Response",
+          "soleLowestCount": 44,
+          "soleLowestPct": 44.4,
+          "lowestIncludingTiesCount": 50,
+          "lowestIncludingTiesPct": 50.5,
+          "below7Count": 89,
+          "below7Pct": 89.9
+        },
+        "CC": {
+          "code": "CC",
+          "label": "Coherence & Cohesion",
+          "shortLabel": "Coherence",
+          "soleLowestCount": 1,
+          "soleLowestPct": 1,
+          "lowestIncludingTiesCount": 1,
+          "lowestIncludingTiesPct": 1,
+          "below7Count": 48,
+          "below7Pct": 48.5
+        },
+        "LR": {
+          "code": "LR",
+          "label": "Lexical Resource",
+          "shortLabel": "Vocabulary",
+          "soleLowestCount": 2,
+          "soleLowestPct": 2,
+          "lowestIncludingTiesCount": 6,
+          "lowestIncludingTiesPct": 6.1,
+          "below7Count": 91,
+          "below7Pct": 91.9
+        },
+        "GRA": {
+          "code": "GRA",
+          "label": "Grammatical Range & Accuracy",
+          "shortLabel": "Grammar",
+          "soleLowestCount": 44,
+          "soleLowestPct": 44.4,
+          "lowestIncludingTiesCount": 52,
+          "lowestIncludingTiesPct": 52.5,
+          "below7Count": 98,
+          "below7Pct": 99
+        }
+      },
+      "rankedBottlenecks": [
+        {
+          "code": "GRA",
+          "label": "Grammatical Range & Accuracy",
+          "shortLabel": "Grammar",
+          "lowestIncludingTiesCount": 52,
+          "lowestIncludingTiesPct": 52.5,
+          "soleLowestCount": 44,
+          "soleLowestPct": 44.4,
+          "below7Pct": 99
+        },
+        {
+          "code": "TR",
+          "label": "Task Response",
+          "shortLabel": "Task Response",
+          "lowestIncludingTiesCount": 50,
+          "lowestIncludingTiesPct": 50.5,
+          "soleLowestCount": 44,
+          "soleLowestPct": 44.4,
+          "below7Pct": 89.9
+        },
+        {
+          "code": "LR",
+          "label": "Lexical Resource",
+          "shortLabel": "Vocabulary",
+          "lowestIncludingTiesCount": 6,
+          "lowestIncludingTiesPct": 6.1,
+          "soleLowestCount": 2,
+          "soleLowestPct": 2,
+          "below7Pct": 91.9
+        },
+        {
+          "code": "CC",
+          "label": "Coherence & Cohesion",
+          "shortLabel": "Coherence",
+          "lowestIncludingTiesCount": 1,
+          "lowestIncludingTiesPct": 1,
+          "soleLowestCount": 1,
+          "soleLowestPct": 1,
+          "below7Pct": 48.5
+        }
+      ],
+      "trOrCcIsLowestCount": 51,
+      "trOrCcIsLowestPct": 51.5,
+      "trOrCcSolelyLowestCount": 45,
+      "trOrCcSolelyLowestPct": 45.5,
+      "lrOrGraIsLowestCount": 54,
+      "lrOrGraIsLowestPct": 54.5,
+      "lrOrGraSolelyLowestCount": 48,
+      "lrOrGraSolelyLowestPct": 48.5,
+      "nearMissClb9": {
+        "atLeastOneCriterion7PlusCount": 65,
+        "atLeastOneCriterion7PlusPct": 65.7,
+        "twoOrMoreCriteria7PlusCount": 5,
+        "twoOrMoreCriteria7PlusPct": 5.1,
+        "threeOrMoreCriteria7PlusCount": 0,
+        "threeOrMoreCriteria7PlusPct": 0,
+        "withinHalfBandOf7Count": 28,
+        "withinHalfBandOf7Pct": 28.3,
+        "withinOneBandOf7Count": 50,
+        "withinOneBandOf7Pct": 50.5,
+        "meanSumGapToBand7": 1.44
+      },
+      "vocabAndGrammarMyth": {
+        "lr7PlusCount": 8,
+        "lr7PlusPct": 8.1,
+        "gra7PlusCount": 1,
+        "gra7PlusPct": 1,
+        "lrOrGra7PlusCount": 9,
+        "lrOrGra7PlusPct": 9.1,
+        "lrAndGra7PlusCount": 0,
+        "lrAndGra7PlusPct": 0,
+        "lrOrGra7PlusPulledDownByTrOrCcCount": 9,
+        "lrOrGra7PlusPulledDownByTrOrCcPct": 9.1,
+        "lrOrGra7PlusPulledDownByTrCount": 9,
+        "lrOrGra7PlusPulledDownByTrPct": 9.1,
+        "lrOrGra7PlusPulledDownByCcCount": 7,
+        "lrOrGra7PlusPulledDownByCcPct": 7.1,
+        "trBelowLrCount": 61,
+        "trBelowLrPct": 61.6,
+        "ccBelowLrCount": 18,
+        "ccBelowLrPct": 18.2,
+        "minTrCcBelowMinLrGraCount": 45,
+        "minTrCcBelowMinLrGraPct": 45.5
+      },
+      "criterionSpread": {
+        "mean": 1.54,
+        "median": 1,
+        "max": 6.5,
+        "spreadGe05Pct": 93.9,
+        "spreadGe10Pct": 62.6,
+        "spreadGe15Pct": 31.3
+      }
+    },
+    "allEssaysSpread": {
+      "mean": 1.61,
+      "median": 1.5,
+      "max": 6.5,
+      "spreadGe05Pct": 98.1,
+      "spreadGe10Pct": 85.1,
+      "spreadGe15Pct": 52.9
+    }
+  },
+  "wordCountAnalysis": {
+    "meanWords": 270.8,
+    "medianWords": 268,
+    "p25Words": 251,
+    "p75Words": 287,
+    "minWords": 137,
+    "maxWords": 398,
+    "under240Count": 67,
+    "under240Pct": 14.5,
+    "under240MeanOverall": 6.66,
+    "under240Band7PlusPct": 46.3,
+    "under250Count": 105,
+    "under250Pct": 22.7,
+    "over350Count": 16,
+    "over350Pct": 3.5,
+    "over350MeanOverall": 7.09,
+    "over350Band7PlusPct": 75,
+    "buckets": [
+      {
+        "key": "under_250",
+        "label": "<250",
+        "count": 105,
+        "pct": 22.7,
+        "meanOverall": 6.79,
+        "medianOverall": 7,
+        "band7PlusCount": 54,
+        "band7PlusPct": 51.4,
+        "meanTR": 6.4,
+        "meanCC": 7.39,
+        "meanLR": 6.76,
+        "meanGRA": 6.5
+      },
+      {
+        "key": "250_299",
+        "label": "250–299",
+        "count": 281,
+        "pct": 60.7,
+        "meanOverall": 7.22,
+        "medianOverall": 7,
+        "band7PlusCount": 236,
+        "band7PlusPct": 84,
+        "meanTR": 7.56,
+        "meanCC": 7.72,
+        "meanLR": 6.94,
+        "meanGRA": 6.62
+      },
+      {
+        "key": "300_349",
+        "label": "300–349",
+        "count": 61,
+        "pct": 13.2,
+        "meanOverall": 7.39,
+        "medianOverall": 7.5,
+        "band7PlusCount": 53,
+        "band7PlusPct": 86.9,
+        "meanTR": 7.97,
+        "meanCC": 7.81,
+        "meanLR": 7.06,
+        "meanGRA": 6.69
+      },
+      {
+        "key": "350_399",
+        "label": "350–399",
+        "count": 16,
+        "pct": 3.5,
+        "meanOverall": 7.09,
+        "medianOverall": 7.25,
+        "band7PlusCount": 12,
+        "band7PlusPct": 75,
+        "meanTR": 7.2,
+        "meanCC": 7.54,
+        "meanLR": 6.88,
+        "meanGRA": 6.61
+      },
+      {
+        "key": "400_plus",
+        "label": "400+",
+        "count": 0,
+        "pct": 0,
+        "meanOverall": null,
+        "medianOverall": null,
+        "band7PlusCount": 0,
+        "band7PlusPct": 0,
+        "meanTR": null,
+        "meanCC": null,
+        "meanLR": null,
+        "meanGRA": null
+      }
+    ],
+    "paragraphStructure": {
+      "evaluatedEssays": 463,
+      "fourOrMoreParagraphs": {
+        "count": 460,
+        "pct": 99.4,
+        "meanOverall": 7.14,
+        "band7PlusPct": 76.7
+      },
+      "fewerThanFourParagraphs": {
+        "count": 3,
+        "pct": 0.6,
+        "meanOverall": 6.83,
+        "band7PlusPct": 66.7
+      },
+      "averagesAmongFourPlusPara": {
+        "introWordsMean": 34.2,
+        "introWordsMedian": 34,
+        "mbp1WordsMean": 96,
+        "mbp2WordsMean": 95.7,
+        "concWordsMean": 35.8,
+        "bodyGapMean": 17.1
+      },
+      "introLength": {
+        "under20": {
+          "count": 9,
+          "pct": 2,
+          "meanOverall": 6.11,
+          "band7PlusPct": 33.3
+        },
+        "ideal20To45": {
+          "count": 418,
+          "pct": 90.9,
+          "meanOverall": 7.17,
+          "band7PlusPct": 78
+        },
+        "over45": {
+          "count": 33,
+          "pct": 7.2,
+          "meanOverall": 7.05,
+          "band7PlusPct": 72.7
+        }
+      },
+      "bodyDevelopment": {
+        "eitherBodyUnder80": {
+          "count": 144,
+          "pct": 31.3,
+          "meanOverall": 6.87,
+          "band7PlusPct": 63.2
+        },
+        "bothBodies80Plus": {
+          "count": 316,
+          "pct": 68.7,
+          "meanOverall": 7.26,
+          "band7PlusPct": 82.9
+        }
+      },
+      "bodyBalance": {
+        "imbalancedGe20Words": {
+          "count": 155,
+          "pct": 33.7,
+          "meanOverall": 7.08,
+          "band7PlusPct": 72.9
+        },
+        "balancedUnder20Words": {
+          "count": 305,
+          "pct": 66.3,
+          "meanOverall": 7.17,
+          "band7PlusPct": 78.7
+        }
+      },
+      "conclusionLength": {
+        "under20": {
+          "count": 4,
+          "pct": 0.9,
+          "meanOverall": 6.5,
+          "band7PlusPct": 50
+        },
+        "ideal20To50": {
+          "count": 430,
+          "pct": 93.5,
+          "meanOverall": 7.14,
+          "band7PlusPct": 76.7
+        },
+        "over50": {
+          "count": 26,
+          "pct": 5.7,
+          "meanOverall": 7.21,
+          "band7PlusPct": 80.8
+        }
+      }
+    }
+  },
+  "essayTypeBreakdown": [
+    {
+      "code": "PN",
+      "label": "Advantages and disadvantages",
+      "count": 123,
+      "pct": 26.6,
+      "meanOverall": 7.24,
+      "medianOverall": 7,
+      "band7PlusCount": 97,
+      "band7PlusPct": 78.9,
+      "meanTR": 7.41,
+      "meanCC": 7.8,
+      "meanLR": 7,
+      "meanGRA": 6.73
+    },
+    {
+      "code": "DIS",
+      "label": "Discuss both views",
+      "count": 116,
+      "pct": 25.1,
+      "meanOverall": 7.03,
+      "medianOverall": 7,
+      "band7PlusCount": 80,
+      "band7PlusPct": 69,
+      "meanTR": 6.95,
+      "meanCC": 7.68,
+      "meanLR": 6.87,
+      "meanGRA": 6.58
+    },
+    {
+      "code": "CS",
+      "label": "Causes and solutions",
+      "count": 88,
+      "pct": 19,
+      "meanOverall": 7.2,
+      "medianOverall": 7.5,
+      "band7PlusCount": 75,
+      "band7PlusPct": 85.2,
+      "meanTR": 7.8,
+      "meanCC": 7.55,
+      "meanLR": 6.87,
+      "meanGRA": 6.55
+    },
+    {
+      "code": "ADONE",
+      "label": "Agree or disagree",
+      "count": 67,
+      "pct": 14.5,
+      "meanOverall": 6.99,
+      "medianOverall": 7,
+      "band7PlusCount": 48,
+      "band7PlusPct": 71.6,
+      "meanTR": 7.13,
+      "meanCC": 7.48,
+      "meanLR": 6.82,
+      "meanGRA": 6.51
+    },
+    {
+      "code": "ADP",
+      "label": "Partly agree",
+      "count": 32,
+      "pct": 6.9,
+      "meanOverall": 7.16,
+      "medianOverall": 7,
+      "band7PlusCount": 25,
+      "band7PlusPct": 78.1,
+      "meanTR": 7.42,
+      "meanCC": 7.78,
+      "meanLR": 6.93,
+      "meanGRA": 6.59
+    },
+    {
+      "code": "CE",
+      "label": "Causes and effects",
+      "count": 16,
+      "pct": 3.5,
+      "meanOverall": 7.31,
+      "medianOverall": 7.25,
+      "band7PlusCount": 15,
+      "band7PlusPct": 93.8,
+      "meanTR": 8.08,
+      "meanCC": 7.51,
+      "meanLR": 6.96,
+      "meanGRA": 6.61
+    },
+    {
+      "code": "ADC",
+      "label": "Agree or disagree: comparison",
+      "count": 13,
+      "pct": 2.8,
+      "meanOverall": 7.08,
+      "medianOverall": 7,
+      "band7PlusCount": 10,
+      "band7PlusPct": 76.9,
+      "meanTR": 6.82,
+      "meanCC": 7.67,
+      "meanLR": 6.94,
+      "meanGRA": 6.61
+    },
+    {
+      "code": "ES",
+      "label": "Effects and solutions",
+      "count": 8,
+      "pct": 1.7,
+      "meanOverall": 7.19,
+      "medianOverall": 7.5,
+      "band7PlusCount": 5,
+      "band7PlusPct": 62.5,
+      "meanTR": 7.63,
+      "meanCC": 7.23,
+      "meanLR": 7.06,
+      "meanGRA": 6.53
+    }
+  ],
+  "checklistAutopsy": {
+    "taskResponse": {
+      "all": [
+        {
+          "key": "idea_extension",
+          "label": "Extending ideas beyond one sentence",
+          "evaluated": 463,
+          "metCount": 323,
+          "metPct": 69.8,
+          "partlyCount": 95,
+          "partlyPct": 20.5,
+          "missedCount": 45,
+          "missedPct": 9.7,
+          "failedOrPartlyCount": 140,
+          "failedOrPartlyPct": 30.2
+        },
+        {
+          "key": "conclusion_summary",
+          "label": "Conclusion restatement & point summary",
+          "evaluated": 463,
+          "metCount": 355,
+          "metPct": 76.7,
+          "partlyCount": 42,
+          "partlyPct": 9.1,
+          "missedCount": 66,
+          "missedPct": 14.3,
+          "failedOrPartlyCount": 108,
+          "failedOrPartlyPct": 23.3
+        },
+        {
+          "key": "idea_specificity",
+          "label": "Specific, detailed support (not vague)",
+          "evaluated": 462,
+          "metCount": 368,
+          "metPct": 79.7,
+          "partlyCount": 69,
+          "partlyPct": 14.9,
+          "missedCount": 25,
+          "missedPct": 5.4,
+          "failedOrPartlyCount": 94,
+          "failedOrPartlyPct": 20.3
+        },
+        {
+          "key": "intro_stance",
+          "label": "Introduction paraphrase & clear position/plan",
+          "evaluated": 463,
+          "metCount": 374,
+          "metPct": 80.8,
+          "partlyCount": 40,
+          "partlyPct": 8.6,
+          "missedCount": 49,
+          "missedPct": 10.6,
+          "failedOrPartlyCount": 89,
+          "failedOrPartlyPct": 19.2
+        },
+        {
+          "key": "word_count_min",
+          "label": "Meeting minimum word-count threshold (>240 words)",
+          "evaluated": 453,
+          "metCount": 386,
+          "metPct": 85.2,
+          "partlyCount": 0,
+          "partlyPct": 0,
+          "missedCount": 67,
+          "missedPct": 14.8,
+          "failedOrPartlyCount": 67,
+          "failedOrPartlyPct": 14.8
+        },
+        {
+          "key": "idea_relevance",
+          "label": "On-topic, relevant body ideas",
+          "evaluated": 463,
+          "metCount": 399,
+          "metPct": 86.2,
+          "partlyCount": 26,
+          "partlyPct": 5.6,
+          "missedCount": 38,
+          "missedPct": 8.2,
+          "failedOrPartlyCount": 64,
+          "failedOrPartlyPct": 13.8
+        },
+        {
+          "key": "body2_framing",
+          "label": "Body 2 opening tone & transition",
+          "evaluated": 395,
+          "metCount": 358,
+          "metPct": 90.6,
+          "partlyCount": 2,
+          "partlyPct": 0.5,
+          "missedCount": 35,
+          "missedPct": 8.9,
+          "failedOrPartlyCount": 37,
+          "failedOrPartlyPct": 9.4
+        },
+        {
+          "key": "body_organization",
+          "label": "Body paragraph side/role placement",
+          "evaluated": 463,
+          "metCount": 420,
+          "metPct": 90.7,
+          "partlyCount": 14,
+          "partlyPct": 3,
+          "missedCount": 29,
+          "missedPct": 6.3,
+          "failedOrPartlyCount": 43,
+          "failedOrPartlyPct": 9.3
+        },
+        {
+          "key": "body1_framing",
+          "label": "Body 1 opening tone & framing",
+          "evaluated": 461,
+          "metCount": 422,
+          "metPct": 91.5,
+          "partlyCount": 12,
+          "partlyPct": 2.6,
+          "missedCount": 27,
+          "missedPct": 5.9,
+          "failedOrPartlyCount": 39,
+          "failedOrPartlyPct": 8.5
+        }
+      ],
+      "band60And65": [
+        {
+          "key": "intro_stance",
+          "label": "Introduction paraphrase & clear position/plan",
+          "evaluated": 99,
+          "metCount": 45,
+          "metPct": 45.5,
+          "partlyCount": 23,
+          "partlyPct": 23.2,
+          "missedCount": 31,
+          "missedPct": 31.3,
+          "failedOrPartlyCount": 54,
+          "failedOrPartlyPct": 54.5
+        },
+        {
+          "key": "idea_extension",
+          "label": "Extending ideas beyond one sentence",
+          "evaluated": 99,
+          "metCount": 53,
+          "metPct": 53.5,
+          "partlyCount": 32,
+          "partlyPct": 32.3,
+          "missedCount": 14,
+          "missedPct": 14.1,
+          "failedOrPartlyCount": 46,
+          "failedOrPartlyPct": 46.5
+        },
+        {
+          "key": "conclusion_summary",
+          "label": "Conclusion restatement & point summary",
+          "evaluated": 99,
+          "metCount": 54,
+          "metPct": 54.5,
+          "partlyCount": 17,
+          "partlyPct": 17.2,
+          "missedCount": 28,
+          "missedPct": 28.3,
+          "failedOrPartlyCount": 45,
+          "failedOrPartlyPct": 45.5
+        },
+        {
+          "key": "idea_specificity",
+          "label": "Specific, detailed support (not vague)",
+          "evaluated": 99,
+          "metCount": 56,
+          "metPct": 56.6,
+          "partlyCount": 33,
+          "partlyPct": 33.3,
+          "missedCount": 10,
+          "missedPct": 10.1,
+          "failedOrPartlyCount": 43,
+          "failedOrPartlyPct": 43.4
+        },
+        {
+          "key": "idea_relevance",
+          "label": "On-topic, relevant body ideas",
+          "evaluated": 99,
+          "metCount": 66,
+          "metPct": 66.7,
+          "partlyCount": 15,
+          "partlyPct": 15.2,
+          "missedCount": 18,
+          "missedPct": 18.2,
+          "failedOrPartlyCount": 33,
+          "failedOrPartlyPct": 33.3
+        },
+        {
+          "key": "word_count_min",
+          "label": "Meeting minimum word-count threshold (>240 words)",
+          "evaluated": 98,
+          "metCount": 66,
+          "metPct": 67.3,
+          "partlyCount": 0,
+          "partlyPct": 0,
+          "missedCount": 32,
+          "missedPct": 32.7,
+          "failedOrPartlyCount": 32,
+          "failedOrPartlyPct": 32.7
+        },
+        {
+          "key": "body2_framing",
+          "label": "Body 2 opening tone & transition",
+          "evaluated": 81,
+          "metCount": 57,
+          "metPct": 70.4,
+          "partlyCount": 1,
+          "partlyPct": 1.2,
+          "missedCount": 23,
+          "missedPct": 28.4,
+          "failedOrPartlyCount": 24,
+          "failedOrPartlyPct": 29.6
+        },
+        {
+          "key": "body_organization",
+          "label": "Body paragraph side/role placement",
+          "evaluated": 99,
+          "metCount": 70,
+          "metPct": 70.7,
+          "partlyCount": 7,
+          "partlyPct": 7.1,
+          "missedCount": 22,
+          "missedPct": 22.2,
+          "failedOrPartlyCount": 29,
+          "failedOrPartlyPct": 29.3
+        },
+        {
+          "key": "body1_framing",
+          "label": "Body 1 opening tone & framing",
+          "evaluated": 98,
+          "metCount": 76,
+          "metPct": 77.6,
+          "partlyCount": 6,
+          "partlyPct": 6.1,
+          "missedCount": 16,
+          "missedPct": 16.3,
+          "failedOrPartlyCount": 22,
+          "failedOrPartlyPct": 22.4
+        }
+      ],
+      "band65": [
+        {
+          "key": "intro_stance",
+          "label": "Introduction paraphrase & clear position/plan",
+          "evaluated": 73,
+          "metCount": 39,
+          "metPct": 53.4,
+          "partlyCount": 20,
+          "partlyPct": 27.4,
+          "missedCount": 14,
+          "missedPct": 19.2,
+          "failedOrPartlyCount": 34,
+          "failedOrPartlyPct": 46.6
+        },
+        {
+          "key": "idea_extension",
+          "label": "Extending ideas beyond one sentence",
+          "evaluated": 73,
+          "metCount": 39,
+          "metPct": 53.4,
+          "partlyCount": 22,
+          "partlyPct": 30.1,
+          "missedCount": 12,
+          "missedPct": 16.4,
+          "failedOrPartlyCount": 34,
+          "failedOrPartlyPct": 46.6
+        },
+        {
+          "key": "idea_specificity",
+          "label": "Specific, detailed support (not vague)",
+          "evaluated": 73,
+          "metCount": 42,
+          "metPct": 57.5,
+          "partlyCount": 25,
+          "partlyPct": 34.2,
+          "missedCount": 6,
+          "missedPct": 8.2,
+          "failedOrPartlyCount": 31,
+          "failedOrPartlyPct": 42.5
+        },
+        {
+          "key": "conclusion_summary",
+          "label": "Conclusion restatement & point summary",
+          "evaluated": 73,
+          "metCount": 45,
+          "metPct": 61.6,
+          "partlyCount": 10,
+          "partlyPct": 13.7,
+          "missedCount": 18,
+          "missedPct": 24.7,
+          "failedOrPartlyCount": 28,
+          "failedOrPartlyPct": 38.4
+        },
+        {
+          "key": "word_count_min",
+          "label": "Meeting minimum word-count threshold (>240 words)",
+          "evaluated": 72,
+          "metCount": 51,
+          "metPct": 70.8,
+          "partlyCount": 0,
+          "partlyPct": 0,
+          "missedCount": 21,
+          "missedPct": 29.2,
+          "failedOrPartlyCount": 21,
+          "failedOrPartlyPct": 29.2
+        },
+        {
+          "key": "body2_framing",
+          "label": "Body 2 opening tone & transition",
+          "evaluated": 61,
+          "metCount": 45,
+          "metPct": 73.8,
+          "partlyCount": 1,
+          "partlyPct": 1.6,
+          "missedCount": 15,
+          "missedPct": 24.6,
+          "failedOrPartlyCount": 16,
+          "failedOrPartlyPct": 26.2
+        },
+        {
+          "key": "idea_relevance",
+          "label": "On-topic, relevant body ideas",
+          "evaluated": 73,
+          "metCount": 54,
+          "metPct": 74,
+          "partlyCount": 10,
+          "partlyPct": 13.7,
+          "missedCount": 9,
+          "missedPct": 12.3,
+          "failedOrPartlyCount": 19,
+          "failedOrPartlyPct": 26
+        },
+        {
+          "key": "body_organization",
+          "label": "Body paragraph side/role placement",
+          "evaluated": 73,
+          "metCount": 57,
+          "metPct": 78.1,
+          "partlyCount": 3,
+          "partlyPct": 4.1,
+          "missedCount": 13,
+          "missedPct": 17.8,
+          "failedOrPartlyCount": 16,
+          "failedOrPartlyPct": 21.9
+        },
+        {
+          "key": "body1_framing",
+          "label": "Body 1 opening tone & framing",
+          "evaluated": 73,
+          "metCount": 57,
+          "metPct": 78.1,
+          "partlyCount": 5,
+          "partlyPct": 6.8,
+          "missedCount": 11,
+          "missedPct": 15.1,
+          "failedOrPartlyCount": 16,
+          "failedOrPartlyPct": 21.9
+        }
+      ],
+      "band7Plus": [
+        {
+          "key": "idea_extension",
+          "label": "Extending ideas beyond one sentence",
+          "evaluated": 355,
+          "metCount": 267,
+          "metPct": 75.2,
+          "partlyCount": 58,
+          "partlyPct": 16.3,
+          "missedCount": 30,
+          "missedPct": 8.5,
+          "failedOrPartlyCount": 88,
+          "failedOrPartlyPct": 24.8
+        },
+        {
+          "key": "conclusion_summary",
+          "label": "Conclusion restatement & point summary",
+          "evaluated": 355,
+          "metCount": 296,
+          "metPct": 83.4,
+          "partlyCount": 23,
+          "partlyPct": 6.5,
+          "missedCount": 36,
+          "missedPct": 10.1,
+          "failedOrPartlyCount": 59,
+          "failedOrPartlyPct": 16.6
+        },
+        {
+          "key": "idea_specificity",
+          "label": "Specific, detailed support (not vague)",
+          "evaluated": 354,
+          "metCount": 307,
+          "metPct": 86.7,
+          "partlyCount": 34,
+          "partlyPct": 9.6,
+          "missedCount": 13,
+          "missedPct": 3.7,
+          "failedOrPartlyCount": 47,
+          "failedOrPartlyPct": 13.3
+        },
+        {
+          "key": "word_count_min",
+          "label": "Meeting minimum word-count threshold (>240 words)",
+          "evaluated": 346,
+          "metCount": 315,
+          "metPct": 91,
+          "partlyCount": 0,
+          "partlyPct": 0,
+          "missedCount": 31,
+          "missedPct": 9,
+          "failedOrPartlyCount": 31,
+          "failedOrPartlyPct": 9
+        },
+        {
+          "key": "intro_stance",
+          "label": "Introduction paraphrase & clear position/plan",
+          "evaluated": 355,
+          "metCount": 328,
+          "metPct": 92.4,
+          "partlyCount": 16,
+          "partlyPct": 4.5,
+          "missedCount": 11,
+          "missedPct": 3.1,
+          "failedOrPartlyCount": 27,
+          "failedOrPartlyPct": 7.6
+        },
+        {
+          "key": "idea_relevance",
+          "label": "On-topic, relevant body ideas",
+          "evaluated": 355,
+          "metCount": 332,
+          "metPct": 93.5,
+          "partlyCount": 9,
+          "partlyPct": 2.5,
+          "missedCount": 14,
+          "missedPct": 3.9,
+          "failedOrPartlyCount": 23,
+          "failedOrPartlyPct": 6.5
+        },
+        {
+          "key": "body1_framing",
+          "label": "Body 1 opening tone & framing",
+          "evaluated": 354,
+          "metCount": 341,
+          "metPct": 96.3,
+          "partlyCount": 4,
+          "partlyPct": 1.1,
+          "missedCount": 9,
+          "missedPct": 2.5,
+          "failedOrPartlyCount": 13,
+          "failedOrPartlyPct": 3.7
+        },
+        {
+          "key": "body2_framing",
+          "label": "Body 2 opening tone & transition",
+          "evaluated": 307,
+          "metCount": 297,
+          "metPct": 96.7,
+          "partlyCount": 1,
+          "partlyPct": 0.3,
+          "missedCount": 9,
+          "missedPct": 2.9,
+          "failedOrPartlyCount": 10,
+          "failedOrPartlyPct": 3.3
+        },
+        {
+          "key": "body_organization",
+          "label": "Body paragraph side/role placement",
+          "evaluated": 355,
+          "metCount": 346,
+          "metPct": 97.5,
+          "partlyCount": 5,
+          "partlyPct": 1.4,
+          "missedCount": 4,
+          "missedPct": 1.1,
+          "failedOrPartlyCount": 9,
+          "failedOrPartlyPct": 2.5
+        }
+      ]
+    },
+    "coherenceCohesion": {
+      "all": [
+        {
+          "key": "intra_paragraph_flow",
+          "label": "Transitions between ideas within paragraphs",
+          "evaluated": 462,
+          "metCount": 352,
+          "metPct": 76.2,
+          "partlyCount": 84,
+          "partlyPct": 18.2,
+          "missedCount": 26,
+          "missedPct": 5.6,
+          "failedOrPartlyCount": 110,
+          "failedOrPartlyPct": 23.8
+        },
+        {
+          "key": "linking_words",
+          "label": "Appropriate linking words (no overuse/underuse)",
+          "evaluated": 461,
+          "metCount": 370,
+          "metPct": 80.3,
+          "partlyCount": 71,
+          "partlyPct": 15.4,
+          "missedCount": 20,
+          "missedPct": 4.3,
+          "failedOrPartlyCount": 91,
+          "failedOrPartlyPct": 19.7
+        },
+        {
+          "key": "inter_paragraph_transitions",
+          "label": "Transitions between paragraphs",
+          "evaluated": 463,
+          "metCount": 407,
+          "metPct": 87.9,
+          "partlyCount": 40,
+          "partlyPct": 8.6,
+          "missedCount": 16,
+          "missedPct": 3.5,
+          "failedOrPartlyCount": 56,
+          "failedOrPartlyPct": 12.1
+        },
+        {
+          "key": "paragraph_structure",
+          "label": "Clear 4-paragraph essay structure",
+          "evaluated": 463,
+          "metCount": 445,
+          "metPct": 96.1,
+          "partlyCount": 4,
+          "partlyPct": 0.9,
+          "missedCount": 14,
+          "missedPct": 3,
+          "failedOrPartlyCount": 18,
+          "failedOrPartlyPct": 3.9
+        }
+      ],
+      "band60And65": [
+        {
+          "key": "linking_words",
+          "label": "Appropriate linking words (no overuse/underuse)",
+          "evaluated": 97,
+          "metCount": 52,
+          "metPct": 53.6,
+          "partlyCount": 34,
+          "partlyPct": 35.1,
+          "missedCount": 11,
+          "missedPct": 11.3,
+          "failedOrPartlyCount": 45,
+          "failedOrPartlyPct": 46.4
+        },
+        {
+          "key": "intra_paragraph_flow",
+          "label": "Transitions between ideas within paragraphs",
+          "evaluated": 98,
+          "metCount": 53,
+          "metPct": 54.1,
+          "partlyCount": 31,
+          "partlyPct": 31.6,
+          "missedCount": 14,
+          "missedPct": 14.3,
+          "failedOrPartlyCount": 45,
+          "failedOrPartlyPct": 45.9
+        },
+        {
+          "key": "inter_paragraph_transitions",
+          "label": "Transitions between paragraphs",
+          "evaluated": 99,
+          "metCount": 76,
+          "metPct": 76.8,
+          "partlyCount": 15,
+          "partlyPct": 15.2,
+          "missedCount": 8,
+          "missedPct": 8.1,
+          "failedOrPartlyCount": 23,
+          "failedOrPartlyPct": 23.2
+        },
+        {
+          "key": "paragraph_structure",
+          "label": "Clear 4-paragraph essay structure",
+          "evaluated": 99,
+          "metCount": 93,
+          "metPct": 93.9,
+          "partlyCount": 1,
+          "partlyPct": 1,
+          "missedCount": 5,
+          "missedPct": 5.1,
+          "failedOrPartlyCount": 6,
+          "failedOrPartlyPct": 6.1
+        }
+      ],
+      "band65": [
+        {
+          "key": "linking_words",
+          "label": "Appropriate linking words (no overuse/underuse)",
+          "evaluated": 72,
+          "metCount": 39,
+          "metPct": 54.2,
+          "partlyCount": 26,
+          "partlyPct": 36.1,
+          "missedCount": 7,
+          "missedPct": 9.7,
+          "failedOrPartlyCount": 33,
+          "failedOrPartlyPct": 45.8
+        },
+        {
+          "key": "intra_paragraph_flow",
+          "label": "Transitions between ideas within paragraphs",
+          "evaluated": 73,
+          "metCount": 40,
+          "metPct": 54.8,
+          "partlyCount": 25,
+          "partlyPct": 34.2,
+          "missedCount": 8,
+          "missedPct": 11,
+          "failedOrPartlyCount": 33,
+          "failedOrPartlyPct": 45.2
+        },
+        {
+          "key": "inter_paragraph_transitions",
+          "label": "Transitions between paragraphs",
+          "evaluated": 73,
+          "metCount": 60,
+          "metPct": 82.2,
+          "partlyCount": 11,
+          "partlyPct": 15.1,
+          "missedCount": 2,
+          "missedPct": 2.7,
+          "failedOrPartlyCount": 13,
+          "failedOrPartlyPct": 17.8
+        },
+        {
+          "key": "paragraph_structure",
+          "label": "Clear 4-paragraph essay structure",
+          "evaluated": 73,
+          "metCount": 68,
+          "metPct": 93.2,
+          "partlyCount": 0,
+          "partlyPct": 0,
+          "missedCount": 5,
+          "missedPct": 6.8,
+          "failedOrPartlyCount": 5,
+          "failedOrPartlyPct": 6.8
+        }
+      ],
+      "band7Plus": [
+        {
+          "key": "intra_paragraph_flow",
+          "label": "Transitions between ideas within paragraphs",
+          "evaluated": 355,
+          "metCount": 295,
+          "metPct": 83.1,
+          "partlyCount": 52,
+          "partlyPct": 14.6,
+          "missedCount": 8,
+          "missedPct": 2.3,
+          "failedOrPartlyCount": 60,
+          "failedOrPartlyPct": 16.9
+        },
+        {
+          "key": "linking_words",
+          "label": "Appropriate linking words (no overuse/underuse)",
+          "evaluated": 355,
+          "metCount": 313,
+          "metPct": 88.2,
+          "partlyCount": 37,
+          "partlyPct": 10.4,
+          "missedCount": 5,
+          "missedPct": 1.4,
+          "failedOrPartlyCount": 42,
+          "failedOrPartlyPct": 11.8
+        },
+        {
+          "key": "inter_paragraph_transitions",
+          "label": "Transitions between paragraphs",
+          "evaluated": 355,
+          "metCount": 328,
+          "metPct": 92.4,
+          "partlyCount": 21,
+          "partlyPct": 5.9,
+          "missedCount": 6,
+          "missedPct": 1.7,
+          "failedOrPartlyCount": 27,
+          "failedOrPartlyPct": 7.6
+        },
+        {
+          "key": "paragraph_structure",
+          "label": "Clear 4-paragraph essay structure",
+          "evaluated": 355,
+          "metCount": 347,
+          "metPct": 97.7,
+          "partlyCount": 2,
+          "partlyPct": 0.6,
+          "missedCount": 6,
+          "missedPct": 1.7,
+          "failedOrPartlyCount": 8,
+          "failedOrPartlyPct": 2.3
+        }
+      ]
+    }
+  },
+  "languageErrorTaxonomy": {
+    "sampleSize": 82,
+    "sampleNote": "Measured on the modular-pipeline essay subset that records per-sentence errorType classifications.",
+    "totalCorrections": 909,
+    "meanCorrectionsPerEssay": 11.1,
+    "medianCorrectionsPerEssay": 11,
+    "meanByBandCohort": {
+      "band60And65": 12.2,
+      "band65": 11.9,
+      "band7Plus": 10.6
+    },
+    "byErrorType": [
+      {
+        "type": "grammar",
+        "label": "Grammar",
+        "count": 603,
+        "shareOfErrorsPct": 66.3,
+        "meanPerEssay": 7.35,
+        "essaysAffectedPct": 98.8
+      },
+      {
+        "type": "word_choice",
+        "label": "Word choice",
+        "count": 176,
+        "shareOfErrorsPct": 19.4,
+        "meanPerEssay": 2.15,
+        "essaysAffectedPct": 90.2
+      },
+      {
+        "type": "spelling",
+        "label": "Spelling",
+        "count": 71,
+        "shareOfErrorsPct": 7.8,
+        "meanPerEssay": 0.87,
+        "essaysAffectedPct": 43.9
+      },
+      {
+        "type": "punctuation",
+        "label": "Punctuation",
+        "count": 59,
+        "shareOfErrorsPct": 6.5,
+        "meanPerEssay": 0.72,
+        "essaysAffectedPct": 40.2
+      }
+    ],
+    "byParagraphRole": [
+      {
+        "role": "body",
+        "count": 715,
+        "shareOfErrorsPct": 78.7
+      },
+      {
+        "role": "intro",
+        "count": 97,
+        "shareOfErrorsPct": 10.7
+      },
+      {
+        "role": "conclusion",
+        "count": 97,
+        "shareOfErrorsPct": 10.7
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="430" viewBox="0 0 840 430" role="img" aria-labelledby="title desc">
+  <title id="title">Essay Word Count vs Band 7.0+ Attainment Rate (N = 463)</title>
+  <desc id="desc">Chart showing Band 7.0+ attainment rate across four word-count brackets: under 250 words (51.4%), 250 to 299 words (84.0%), 300 to 349 words (86.9% peak), and 350 to 399 words (75.0%).</desc>
+  <rect width="840" height="430" fill="#ffffff" rx="8"/>
+  <rect x="0.5" y="0.5" width="839" height="429" fill="none" stroke="#e2e8f0" rx="8"/>
+
+  <!-- Header -->
+  <text x="32" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Essay Word Count vs. Band 7.0+ Attainment Curve (N = 463)</text>
+  <text x="32" y="62" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Performance peaks at 300–349 words (86.9% Band 7.0+, mean TR 7.97) before regressing past 350 words (75.0%, mean TR 7.20).</text>
+  <line x1="32" y1="78" x2="808" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Plot Area: x=86..788 (w=702), y=110..330 (h=220 => 0% to 100%, 2.2px/pct) -->
+  <!-- Horizontal Gridlines -->
+  <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 3">
+    <line x1="86" y1="110" x2="788" y2="110"/>
+    <line x1="86" y1="154" x2="788" y2="154"/>
+    <line x1="86" y1="198" x2="788" y2="198"/>
+    <line x1="86" y1="242" x2="788" y2="242"/>
+    <line x1="86" y1="286" x2="788" y2="286"/>
+  </g>
+  <line x1="86" y1="330" x2="788" y2="330" stroke="#64748b" stroke-width="1.3"/>
+  <line x1="86" y1="110" x2="86" y2="330" stroke="#64748b" stroke-width="1.2"/>
+
+  <!-- Y-Axis Labels -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b" text-anchor="end">
+    <text x="76" y="114">100%</text>
+    <text x="76" y="158">80%</text>
+    <text x="76" y="202">60%</text>
+    <text x="76" y="246">40%</text>
+    <text x="76" y="290">20%</text>
+    <text x="76" y="334">0%</text>
+  </g>
+
+  <!-- Corpus Mean Reference Line: 76.7% => y = 330 - 76.7*2.2 = 161.26 -->
+  <line x1="86" y1="161" x2="788" y2="161" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="6 4"/>
+  <text x="784" y="154" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="end">Corpus average: 76.7%</text>
+
+  <!-- Bars (centers: 174, 350, 526, 702; width=104) -->
+  <!-- <250: 51.4% => h=113.1, y=216.9 -->
+  <rect x="122" y="217" width="104" height="113" rx="4" fill="#c2410c" opacity="0.86"/>
+  <!-- 250-299: 84.0% => h=184.8, y=145.2 -->
+  <rect x="298" y="145" width="104" height="185" rx="4" fill="#1e3a5f"/>
+  <!-- 300-349: 86.9% => h=191.2, y=138.8 -->
+  <rect x="474" y="139" width="104" height="191" rx="4" fill="#0f766e"/>
+  <!-- 350-399: 75.0% => h=165.0, y=165.0 -->
+  <rect x="650" y="165" width="104" height="165" rx="4" fill="#64748b"/>
+
+  <!-- Trend Curve Overlay -->
+  <path d="M174 217 C 240 165, 290 148, 350 145 C 420 141, 465 139, 526 139 C 595 139, 640 155, 702 165" fill="none" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="174" cy="217" r="5" fill="#ffffff" stroke="#c2410c" stroke-width="2.5"/>
+  <circle cx="350" cy="145" r="5" fill="#ffffff" stroke="#1e3a5f" stroke-width="2.5"/>
+  <circle cx="526" cy="139" r="6" fill="#0f766e" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="702" cy="165" r="5" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+
+  <!-- Bar Value Callouts -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
+    <text x="174" y="205" font-size="14" font-weight="700" fill="#c2410c">51.4%</text>
+    <text x="350" y="133" font-size="14" font-weight="700" fill="#1e3a5f">84.0%</text>
+    <text x="526" y="124" font-size="14.5" font-weight="700" fill="#0f766e">86.9% (Peak)</text>
+    <text x="702" y="153" font-size="14" font-weight="700" fill="#475569">75.0%</text>
+  </g>
+
+  <!-- X-Axis Labels + Stats -->
+  <g text-anchor="middle">
+    <text x="174" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0f172a">&lt; 250 words</text>
+    <text x="174" y="369" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">n=105 · Mean 6.79 · TR 6.40</text>
+
+    <text x="350" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0f172a">250–299 words</text>
+    <text x="350" y="369" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">n=281 · Mean 7.22 · TR 7.56</text>
+
+    <text x="526" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0f766e">300–349 words</text>
+    <text x="526" y="369" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#0f766e">n=61 · Mean 7.39 · TR 7.97</text>
+
+    <text x="702" y="352" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#0f172a">350–399 words</text>
+    <text x="702" y="369" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b">n=16 · Mean 7.09 · TR 7.20</text>
+  </g>
+
+  <!-- Footer -->
+  <line x1="32" y1="388" x2="808" y2="388" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="32" y="410" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Note: Corpus median = 268 words (IQR 251–287; range 137–398; 0 scripts ≥400 words). Both bodies ≥80w: 82.9% Band 7.0+ vs. 63.2% when either body &lt;80w.</text>
+</svg>

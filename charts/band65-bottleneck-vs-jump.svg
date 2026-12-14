@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="440" viewBox="0 0 880 440" role="img" aria-labelledby="title desc">
+  <title id="title">Vocabulary Myth vs Task Response Driver at Band 6.5 (N = 463)</title>
+  <desc id="desc">Two-panel comparison showing Band 6.5 to Band 7.0+ criterion jumps (Task Response +1.56 vs Vocabulary +0.53 and Grammar +0.45) alongside sole-lowest bottleneck shares among Band 6.5 scripts (Grammar 58.9%, Task Response 28.8%, Vocabulary 2.7%, Coherence 1.4%).</desc>
+  <rect width="880" height="440" fill="#ffffff" rx="8"/>
+  <rect x="0.5" y="0.5" width="879" height="439" fill="none" stroke="#e2e8f0" rx="8"/>
+
+  <!-- Header -->
+  <text x="32" y="40" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0f172a">What Actually Separates Band 6.5 from Band 7.0+ (N = 463 Task 2 Essays)</text>
+  <text x="32" y="62" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">Task Response shows 3.5× the score jump of Grammar and 2.9× Vocabulary; Lexical Resource is the sole bottleneck in just 2.7% of Band 6.5 scripts.</text>
+  <line x1="32" y1="78" x2="848" y2="78" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Panel A: Band 6.5 to 7.0+ Jump -->
+  <text x="32" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">A. Mean Criterion Jump: Band 6.5 (n=73) → Band 7.0+ (n=355)</text>
+  <text x="32" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#64748b">Delta in band points (+Δ)</text>
+
+  <!-- Panel A Grid (x: 170 to 405 => width 235px = 1.80 bands => 130.56 px/band) -->
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="170" y1="140" x2="170" y2="352"/>
+    <line x1="235" y1="140" x2="235" y2="352" stroke-dasharray="3 3"/>
+    <line x1="301" y1="140" x2="301" y2="352" stroke-dasharray="3 3"/>
+    <line x1="366" y1="140" x2="366" y2="352" stroke-dasharray="3 3"/>
+  </g>
+  <line x1="170" y1="140" x2="170" y2="352" stroke="#94a3b8" stroke-width="1.2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="170" y="370">0.0</text>
+    <text x="235" y="370">+0.5</text>
+    <text x="301" y="370">+1.0</text>
+    <text x="366" y="370">+1.5</text>
+  </g>
+
+  <!-- Panel A Bars -->
+  <!-- TR: +1.56 => 203.7px -->
+  <text x="160" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end">Task Response</text>
+  <text x="160" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">6.31 → 7.87</text>
+  <rect x="170" y="155" width="204" height="34" rx="4" fill="#b4232a"/>
+  <text x="382" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#b4232a">+1.56</text>
+
+  <!-- CC: +0.84 => 109.7px -->
+  <text x="160" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="end">Coherence</text>
+  <text x="160" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">7.04 → 7.88</text>
+  <rect x="170" y="209" width="110" height="34" rx="4" fill="#334155"/>
+  <text x="288" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#1e293b">+0.84</text>
+
+  <!-- LR: +0.53 => 69.2px -->
+  <text x="160" y="280" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="end">Vocabulary (LR)</text>
+  <text x="160" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">6.53 → 7.06</text>
+  <rect x="170" y="263" width="69" height="34" rx="4" fill="#94a3b8"/>
+  <text x="247" y="285" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#475569">+0.53</text>
+
+  <!-- GRA: +0.45 => 58.8px -->
+  <text x="160" y="334" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="end">Grammar (GRA)</text>
+  <text x="160" y="349" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">6.28 → 6.73</text>
+  <rect x="170" y="317" width="59" height="34" rx="4" fill="#cbd5e1"/>
+  <text x="237" y="339" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#475569">+0.45</text>
+
+  <!-- Divider -->
+  <line x1="448" y1="96" x2="448" y2="380" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Panel B: Sole Lowest Criterion at Band 6.5 -->
+  <text x="472" y="106" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">B. Sole Lowest Criterion at Band 6.5 (n = 73)</text>
+  <text x="472" y="124" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#64748b">Share of Band 6.5 essays where criterion is uniquely lowest</text>
+
+  <!-- Panel B Grid (x: 590 to 820 => width 230px = 70% => 3.286 px/pct) -->
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="590" y1="140" x2="590" y2="352"/>
+    <line x1="656" y1="140" x2="656" y2="352" stroke-dasharray="3 3"/>
+    <line x1="721" y1="140" x2="721" y2="352" stroke-dasharray="3 3"/>
+    <line x1="787" y1="140" x2="787" y2="352" stroke-dasharray="3 3"/>
+  </g>
+  <line x1="590" y1="140" x2="590" y2="352" stroke="#94a3b8" stroke-width="1.2"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#64748b" text-anchor="middle">
+    <text x="590" y="370">0%</text>
+    <text x="656" y="370">20%</text>
+    <text x="721" y="370">40%</text>
+    <text x="787" y="370">60%</text>
+  </g>
+
+  <!-- GRA: 58.9% (43/73) => 193.5px -->
+  <text x="580" y="172" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end">Grammar (GRA)</text>
+  <text x="580" y="187" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">43 / 73 scripts</text>
+  <rect x="590" y="155" width="194" height="34" rx="4" fill="#1e3a5f"/>
+  <text x="792" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#1e3a5f">58.9%</text>
+
+  <!-- TR: 28.8% (21/73) => 94.6px -->
+  <text x="580" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end">Task Response</text>
+  <text x="580" y="241" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">21 / 73 scripts</text>
+  <rect x="590" y="209" width="95" height="34" rx="4" fill="#b4232a"/>
+  <text x="693" y="231" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#b4232a">28.8%</text>
+
+  <!-- LR: 2.7% (2/73) => 8.9px -->
+  <text x="580" y="280" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="end">Vocabulary (LR)</text>
+  <text x="580" y="295" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">2 / 73 scripts</text>
+  <rect x="590" y="263" width="10" height="34" rx="3" fill="#c2410c"/>
+  <text x="608" y="285" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700" fill="#c2410c">2.7% (sole bottleneck)</text>
+
+  <!-- CC: 1.4% (1/73) => 4.6px -->
+  <text x="580" y="334" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b" text-anchor="end">Coherence</text>
+  <text x="580" y="349" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#64748b" text-anchor="end">1 / 73 scripts</text>
+  <rect x="590" y="317" width="6" height="34" rx="2" fill="#94a3b8"/>
+  <text x="604" y="339" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="600" fill="#475569">1.4%</text>
+
+  <!-- Footer Note -->
+  <line x1="32" y1="396" x2="848" y2="396" stroke="#f1f5f9" stroke-width="1"/>
+  <text x="32" y="418" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#64748b">Note: Remaining 8.2% of Band 6.5 scripts had tied lowest criteria (including ties: GRA 67.1%, TR 35.6%, LR 6.8%, CC 1.4%). Dataset: N = 463 scripts (Jul 2025 – Nov 2026), CC BY 4.0.</text>
+</svg>
